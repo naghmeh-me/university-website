@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: rgba(255 , 255 , 255 , 0.5);
+}
+
+.navbar #c1 .navbar-brand {
+    font-size: 30px;
+}
+
+#Features .row div:nth-child(2) .list-group a div {
+    border-left: 4px solid ghostwhite;
+    color: #333;
+    transition: all 0.5s;
+}
+
+#Features .row div:nth-child(2) .list-group a:hover div {
+    border-left: 4px solid deepskyblue;
+    background-color: ghostwhite;
+    color: deepskyblue;
+}
+
+#Services .row .col-lg-3 .box {
+    border-bottom: 4px solid white ;
+    transition: all 1s;
+}
+
+#Services .row div:first-child .box .icon i {
+    color: deeppink;
+}
+
+
+#Services .row div:first-child .box:hover {
+    border-bottom: 5px solid deeppink ;
+}
+
+#Services .row div:nth-child(2) .box .icon i {
+    color: lightseagreen;
+}
+
+#Services .row div:nth-child(2) .box:hover {
+    border-bottom: 5px solid lightseagreen ;
+}
+
+#Services .row div:nth-child(3) .box .icon i {
+    color: mediumseagreen;
+}
+
+#Services .row div:nth-child(3) .box:hover  {
+    border-bottom: 5px solid mediumseagreen ;
+}
+
+#Services .row div:last-child .box .icon i {
+    color: dodgerblue;
+}
+
+#Services .row div:last-child .box:hover {
+    border-bottom: 5px solid dodgerblue ;
+}
+
+#Portfolio .icons a {
+    color: black;
+    transition: all 0.4s;
+}
+
+#Portfolio .icons a:hover {
+    color: dodgerblue;
+}
+
+#Portfolio .row .col-lg-4 .image-container .img-fluid {
+    transition: all 0.3s ease;
+}
+
+#Portfolio  .row .col-lg-4 .image-container .overlay-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255 , 0.5);
+    color: black;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 20px;
+}
+
+#Portfolio .row .col-lg-4 .image-container:hover .overlay-box {
+    opacity: 1;
+}
+
+#Portfolio .row .col-lg-4 .image-container .overlay-box div div a {
+    width: 40px;
+    height: 40px;
+    background-color: lightcyan;
+}
+
+#Portfolio .row .col-lg-4 .image-container .overlay-box div div a i {
+    font-size: 35px;
+}
+
+#c7 {
+    background-image: linear-gradient(rgba(255 , 255 , 255 , 0.5) , rgba(255 , 255 , 255 , 0.5)) , url(../img/cta-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: auto;
+    min-height: 200px;
+}
+
+#Testimonials .owl-theme .owl-dots .owl-dot.active span {
+  background-color: #0d6efd;
+}
+
+#Clients .row .col-lg-3 .border {
+  height: 150px;
+}
+
+#Clients .row .col-lg-3 .border img {
+    filter: grayscale(20);
+    transition: all 0.3s;
+}
+
+#Clients .row .col-lg-3 .border:hover img {
+    filter: grayscale(0);
+    transform: scale(1.2);
+}
+
+#c12  #myAccordion div a {
+    color: #333;
+    transition: color 0.3s;
+    display: inline-flex;
+}
+
+#c12 #myAccordion div a:not(.collapsed) {
+    color: #0d6efd;
+}
+
+#c12 #muAccordion div a i {
+    transition: transform 0.3s;
+}
+
+#c12 #myAccordion div a:not(.collapsed) i {
+    transform: rotate(180deg);
+}
+
+#Contact .row .col-lg-4 .border .d-flex div {/*icon*/
+    width: 40px;
+    height: 40px;
+}
+
+#c14 .row > div div .d-flex a {/*icon*/
+    height: 40px;
+    width: 40px;
+}
+
+

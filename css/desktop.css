@@ -1,0 +1,66 @@
+@media screen and (min-width: 992px) {
+  #home {
+    margin-top: 100px;
+    margin-bottom: 30px;
+    background-image: url(../img/hero-bg.png);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: 565px;
+    min-height: 600px;
+  }
+
+  #home .row div:nth-child(2) div {
+    padding-left: 200px;
+  }
+
+  #home .row div:nth-child(2) div h2 {
+    font-size: 50px;
+  }
+
+  #home .row div:nth-child(2) div p {
+    font-size: 25px;
+  }
+
+  #Services .row .col-lg-3 > div {
+    height: 320px;
+  }
+
+  #Team {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.5),
+        rgba(255, 255, 255, 0.5)
+      ),
+      url(../img/team-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 800px;
+  }
+
+  #Team .row .col-lg-4 > div:last-child {
+    display: inline-block;
+    margin-top: -50px;
+    width: 350px;
+    height: 100px;
+    overflow: hidden;
+    transition: all 0.5s;
+  }
+
+  #Team .row .col-lg-4:hover div:last-child {
+    height: 150px;
+  }
+
+  #Pricing .row div:last-child .border div:last-child {
+    position: absolute;
+    margin-top: -530px;
+    margin-left: 200px;
+    transform: rotate(40deg);
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  #fixbox {
+    left: 97%;
+    top: 92%;
+  }
+}
